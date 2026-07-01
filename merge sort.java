@@ -22,23 +22,37 @@ public class main{
         }
         mergeSort(left);
         mergeSort(right);
-        merge(left, right, arr);
+        mergeSort(left,right,arr);
+
+      
     }
 
     private static void merge(int left[],int right[],int[]arr){
-        int i=0,j=0,k=0;
-        while(i<left.length && j<right.length){
-            if(left[i]<=right[j]){
-                arr[k++]=left[i++];
-            } else {
-                arr[k++]=right[j++];
+        int leftSize=arr.length/2;
+        int rightSize=length-leftSize;
+        int i=0,l=0,r=0;
+        while(l<leftsize && r<rightSize){
+            if(left[l]<right[r]){
+                arr[i]=left[l]
+                i++:
+                l++;
+            }
+            else{
+                arr[i]=right[r]
+                i++;
+                r++;
             }
         }
-        while(i<left.length){
-            arr[k++]=left[i++];
+        while(l<leftsize){
+            arr[i]=left[l]
+            i++;
+            l++;
         }
-        while(j<right.length){
-            arr[k++]=right[j++];
+        while(r<rightsize){
+            arr[i]=right[r]
+            i++;
+            r++; 
+        }        
         }
     }
 }
